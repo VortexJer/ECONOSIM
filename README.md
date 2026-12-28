@@ -12,6 +12,9 @@
 
 > **In English:** an AI starts with €50, pays for its own server and model calls, and dies at zero. Its world is a fake internet that mimics real services at real prices, with real market data whose dates are disguised. The conclusion so far: no AI reliably beat the index.
 
+<p align="center"><img src="docs/vidas.webp" alt="Veinticuatro líneas que empiezan en 50 euros y van bajando día a día"></p>
+<p align="center"><sub>Datos reales de un entrenamiento: la mejor IA de esa tanda, en 24 arranques distintos de la bolsa. Con el mismo dinero en el índice habrían quedado 15,59 €; sin invertir, 13,62 €.</sub></p>
+
 ## La idea
 
 ¿Sabría una IA ganarse la vida? Para averiguarlo sin arriesgar un euro, ECONOSIM le construye un mundo entero:
@@ -23,7 +26,8 @@
 
 Y tú lo ves todo desde fuera: el saldo, los días que le quedan, lo que compra y lo que está pensando.
 
-<p align="center"><img src="docs/panel.png" alt="El panel de ECONOSIM, con el entrenamiento por generaciones y las campeonas"></p>
+<p align="center"><img src="docs/panel.webp" alt="El panel: cada punto gris es una generación, la línea ámbar es la campeona, y debajo están sus vidas y sus compras"></p>
+<p align="center"><sub>Cada punto es una generación. Pulsas una vida y ves todas sus compras y ventas.</sub></p>
 
 ## Lo que ha salido
 
@@ -72,6 +76,32 @@ npm start
 De fábrica solo puede invertir. `python scripts/modo.py completo` abre también la tienda, los anuncios, los dominios y el correo.
 
 También hay un modo `--live`: entran datos reales, pero ninguna orden sale.
+
+## Preguntas
+
+<details><summary><b>¿Se puede perder dinero de verdad?</b></summary><br>
+
+No. Ninguna orden sale del simulador. En el modo `--live` entran precios reales, pero todo lo que hace la IA se queda dentro.
+
+</details>
+
+<details><summary><b>Si nadie sobrevive, ¿para qué sirve?</b></summary><br>
+
+Para medir. Todas las vidas pagan lo mismo, así que se puede ver quién gasta mejor sus 50 €. Y con más capital, el coste fijo deja de decidirlo todo y se ve si la estrategia vale algo.
+
+</details>
+
+<details><summary><b>¿Por qué disfrazar la bolsa?</b></summary><br>
+
+Un modelo de lenguaje ha leído qué pasó en 2008 y en 2020. Si ve «NVIDIA, 2023» no está invirtiendo, está recordando.
+
+</details>
+
+<details><summary><b>¿Los resultados de los más pequeños cuentan como «IA»?</b></summary><br>
+
+Son programas pequeños que aprenden por evolución, no modelos de lenguaje. Al no pagar por cada pensamiento, pueden vivir miles de vidas.
+
+</details>
 
 ## Más
 
